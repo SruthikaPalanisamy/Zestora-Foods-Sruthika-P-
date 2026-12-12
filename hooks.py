@@ -40,6 +40,27 @@ doctype_js = {
 }
 
 
+fixtures = [
+    {
+        "dt": "Custom Field",
+        "filters": [["module", "=", "zestora_foods"]]
+    },
+    {
+        "dt": "Workflow",
+        "filters": [["name", "in", ["Recipe Change Workflow"]]]
+    },
+    {
+        "dt": "Workflow State"
+    },
+    {
+        "dt": "Workflow Action Master"
+    },
+    {
+        "dt": "Property Setter",
+        "filters": [["module", "=", "zestora_foods"]]
+    }
+]
+
 
 # Apps
 # ------------------

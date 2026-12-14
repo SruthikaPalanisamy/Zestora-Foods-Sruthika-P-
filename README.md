@@ -16,8 +16,6 @@ Ensures food safety by preventing allergen cross-contamination during manufactur
 - Implemented validation in the Job Card to check whether the previous production on the same line involved allergens.
 - Integrated the validation through document events in `hooks.py`.
 
-**Implementation:** `allergen.py`
-
 
 ### 2. BOM Complaint Revision Management
 
